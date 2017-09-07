@@ -1,0 +1,15 @@
+Tinh dịch có màu vàng là gì?, đó là nỗi lo của rất nhiều người đàn ông hoặc là thắc mắc chúng tôi thường nhận được. Để xác định chính xác tình trạng bất thường này bạn buộc phải tới bs để chẩn đoán hay làm cho xét nghiệm. thế nhưng bạn cũng có khả năng [tinh trùng ít có thể có con không](http://phongkhamdakhoathegioi.vn/tinh-trung-it-co-con-khong.html) khoanh vùng bệnh bằng các kiến thức chúng tôi cung cấp dưới đây.
+
+![](http://trungtamytehcm.com/upload/hinhanh/dia-chi-phong-kham-nam-khoa-chat-luong-cao-tai-do.jp)
+
+Chào bạn! Với thắc mắc của bạn Trọng, pk đa.khoa Thế Giới đã tham khảo mong muốn kiến của bác sỹ Lê Vương Văn Vệ - đa khoa Thế Giới , trả lời bạn như sau:
+
+Bình thường, dịch tinh trùng của 1 tỉ lệ khỏe mạnh có màu trắng đục như sữa hay màu vàng nhạt, phụ thuộc vào lượng thành phần có trong tinh khí (nước, fructose, protein, chất béo, tinh trung dac, enzyme hoặc những muối vô cơ). giả dụ lâu ko xuất tinh thì dịch [tinh trùng vón cục màu vàng](http://phongkhamdakhoathegioi.vn/tai-sao-tinh-trung-bi-von-cuc-va-co-mau-vang-duc.html), nhầy hơn. Gia tăng tần suất quan hệ, xuất tinh thì hiện tượng này sẽ biến mất.
+
+Ngoài ra, tinh trùng có thể chuyển sang màu vàng nhạt ví như bạn bị viêm đường sinh dục (viêm tiền liệt tuyến hay viêm túi tinh). nhiều tình trạng bị viêm to lớn, dịch tinh còn có cả mủ do sự mưng mủ của tuyến tiền liệt và bao tinh hoàn, tinh dịch có mùi nghiêm trọng, khó chịu. Lúc này, đàn ông có thể mắc đau, tiểu lắt nhắt hoặc buốt. chế độ ăn uống cũng có thể làm. Ví dụ như, ăn phổ biến hành tây, tỏi hay hẹ giàu sulfur khiến dịch tinh trùng có màu vàng nhạt.
+
+trường hợp tinh dịch của bạn có màu vàng nhạt, hơi trong tuy nhiên k có mùi nghiêm trọng hoặc bạn ko cảm thấy đau thì ko có bệnh gì đáng ngại. Bạn chỉ cần gia tăng tần suất giao hợp hoặc thay đổi thói quen ăn uống là tình trạng này sẽ trở lại bình thường. Ngược lại, giả dụ cảm thấy tinh dịch chuyển màu vàng đậm, nâu nhạt, kèm theo đau rát khi xuất tinh và khi đi tiểu, bạn nên mau chóng đến khám ở khoa cánh mày râu khoa để chẩn đoán nguyên do tinh dịch loãng hay đặc thì tốt hoặc chữa trị cho khoa học.
+
+Về kích thước cậu bé, bạn k kể chính xác "một nửa gang tay" là bao nhiêu cm cần rất khó khẳng định là có bình thường và ko. Chiều dài của cậu bé ở nam giới trưởng thành khi bình thường là 6,6cm, khi cương dương là 11,2cm. cậu nhỏ được xem là ngắn giả dụ chiều dài ngắn hơn 3,8cm khi bình thường, khi cương cứng ngắn hơn 7,8cm. Từ những con số này, bạn có thể so sánh để biết dương vật của mình có nằm ở kích thước trung bình hoặc k. tuy nhiên, bắt buộc kể rõ, kích thước dương vật k quyết định s.khỏe ss của phái mạnh hay không liên quan căn bệnh gì phổ biến tới xúc cảm khi giao cấu chăn gối.
+
+Chính vì thế bạn có thể tự bảo vệ mình bằng liệu pháp tìm hiểu thêm những thông tin nam khoa nên thiết thông qua kham nam khoa o dau hoặc sự hỗ trợ tư vấn MIỄN PHÍ từ đội ngũ bs của Phòng Khám Đa Khoa Thế Giới bằng cách GỌI VÀO 028 39 233 666 - Zalo : 01282546849 (BÁC SỸ THI) TƯ VÂN MIỄN PHÍ
